@@ -1,0 +1,52 @@
+
+BLUESTOCK FINTECH
+DAY 1 - DATA QUALITY REPORT
+
+Total Fund Master Records: 40
+Total NAV History Records: 46000
+
+Total Master Codes: 40
+Total NAV Codes: 40
+Matching Codes: 40
+Missing Codes: 0
+Extra NAV Codes: 0
+
+Missing Scheme Codes: []
+Extra NAV Scheme Codes: []
+
+Validation Percentage: 100.00%
+
+Master Missing Values:
+amfi_code             0
+fund_house            0
+scheme_name           0
+category              0
+sub_category          0
+plan                  0
+launch_date           0
+benchmark             0
+expense_ratio_pct     0
+exit_load_pct         0
+min_sip_amount        0
+min_lumpsum_amount    0
+fund_manager          0
+risk_category         0
+sebi_category_code    0
+
+NAV Missing Values:
+amfi_code    0
+date         0
+nav          0
+
+Master Duplicate Rows:
+0
+
+NAV Duplicate Rows:
+0
+
+API Verification Observation:
+Scheme code 125497 is described as HDFC Top 100
+in the project PDF, but the actual API returns
+SBI Small Cap Fund - Direct Plan - Growth.
+
+See api_scheme_verification.csv for details.
