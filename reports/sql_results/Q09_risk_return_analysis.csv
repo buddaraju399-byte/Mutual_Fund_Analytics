@@ -1,0 +1,6 @@
+risk_grade,total_schemes,avg_1yr_return_pct,avg_3yr_return_pct,avg_5yr_return_pct,avg_sharpe_ratio,avg_volatility_pct,avg_max_drawdown_pct
+Very High,6,22.26,21.69,21.9,0.87,25.0,-20.68
+High,8,15.38,16.21,17.11,0.863,18.75,-23.13
+Moderately High,4,16.19,15.08,14.39,0.958,15.75,-21.67
+Moderate,16,13.5,12.85,13.13,0.927,13.88,-21.97
+Low,6,6.28,6.29,7.45,3.948,2.25,-3.44

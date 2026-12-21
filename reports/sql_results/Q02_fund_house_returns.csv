@@ -1,0 +1,11 @@
+fund_house,total_schemes,avg_1yr_return_pct,avg_3yr_return_pct,avg_5yr_return_pct,avg_sharpe_ratio
+DSP Mutual Fund,3,15.43,16.69,17.32,0.873
+SBI Mutual Fund,5,15.63,15.25,15.32,1.016
+Axis Mutual Fund,4,15.65,15.04,17.34,0.84
+UTI Mutual Fund,3,15.83,14.35,14.32,0.903
+Mirae Asset MF,3,13.73,14.32,14.21,0.923
+Aditya Birla Sun Life MF,3,15.31,13.77,14.87,2.34
+HDFC Mutual Fund,5,12.93,13.49,12.95,1.106
+ICICI Prudential MF,5,13.87,13.29,12.51,2.292
+Kotak Mahindra MF,4,12.87,13.08,13.23,2.248
+Nippon India MF,5,13.58,12.71,14.46,0.986

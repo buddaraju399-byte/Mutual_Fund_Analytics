@@ -1,0 +1,13 @@
+category,total_months,total_net_inflow_crore,avg_monthly_inflow_crore,highest_monthly_inflow,lowest_monthly_inflow,negative_inflow_months
+Liquid,12,451275.0,37606.25,41952.0,32374.0,0
+Sectoral/Thematic,12,103829.0,8652.42,10030.0,7397.0,0
+Flexi Cap,12,63989.0,5332.42,6111.0,4478.0,0
+Large & Mid Cap,12,57752.0,4812.67,5556.0,4214.0,0
+Short Duration,12,55530.0,4627.5,5327.0,4033.0,0
+Mid Cap,12,55312.0,4609.33,5300.0,3897.0,0
+Small Cap,12,46596.0,3883.0,4554.0,3256.0,0
+Hybrid,12,38868.0,3239.0,3684.0,2830.0,0
+Large Cap,12,25633.0,2136.08,2574.0,1870.0,0
+Value/Contra,12,16980.0,1415.0,1595.0,1308.0,0
+Gilt,12,10395.0,866.25,959.0,704.0,0
+ELSS,12,6080.0,506.67,571.0,437.0,0
