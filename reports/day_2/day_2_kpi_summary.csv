@@ -1,0 +1,20 @@
+﻿Metric,Value
+Cleaned Datasets,10
+Database Tables,10
+Total Records,87533
+SQL Columns,82
+Mutual Fund Schemes,40
+Fund Houses,10
+Unique Investors,5000
+Tables With Primary Keys,10
+Foreign Key Relationships,4
+SQL Result Files,10
+Dictionary Coverage,100.00%
+Quality Checks,16
+Passed Checks,16
+Failed Checks,0
+Quality Success Rate,100.00%
+Database Integrity,PASS
+Foreign Key Violations,0
+Pipeline Status,SUCCESS
+Day 2 SQLite Workflow,COMPLETED

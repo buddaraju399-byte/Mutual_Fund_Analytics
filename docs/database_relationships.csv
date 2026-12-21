@@ -1,0 +1,5 @@
+﻿Source Table,Source Column,Reference Table,Reference Column,On Update,On Delete
+nav_history,amfi_code,fund_master,amfi_code,CASCADE,RESTRICT
+scheme_performance,amfi_code,fund_master,amfi_code,CASCADE,RESTRICT
+investor_transactions,amfi_code,fund_master,amfi_code,CASCADE,RESTRICT
+portfolio_holdings,amfi_code,fund_master,amfi_code,CASCADE,RESTRICT

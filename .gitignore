@@ -5,3 +5,44 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .vscode/
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Database files
+data/db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+backups/
+logs/
+*.log
+*.tmp
+
+# Pipeline comparison folders
+reports/check_*/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+serviceAccountKey.json
+
+# Local development files
+.vscode/
+.DS_Store
+Thumbs.db

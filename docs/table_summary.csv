@@ -1,0 +1,11 @@
+﻿Table Name,Description,Source File,Total Records,Total Columns,Primary Key,Foreign Keys,Indexes
+fund_master,Master information about mutual fund schemes.,clean_fund_master.csv,40,15,amfi_code,0,3
+nav_history,Historical Net Asset Value records of mutual fund schemes.,clean_nav.csv,46000,3,"amfi_code, date",1,2
+aum_by_fund_house,Historical assets under management by fund house.,clean_aum_by_fund_house.csv,90,5,"date, fund_house",0,2
+monthly_sip_inflows,Monthly SIP investment inflows and account statistics.,clean_monthly_sip_inflows.csv,48,6,month,0,1
+category_inflows,Category-wise monthly net mutual fund inflows.,clean_category_inflows.csv,144,3,"month, category",0,2
+industry_folio_count,Mutual fund industry folio counts by category.,clean_industry_folio_count.csv,21,6,month,0,1
+scheme_performance,"Scheme returns, risk metrics and performance indicators.",clean_performance.csv,40,19,amfi_code,1,3
+investor_transactions,Investor transaction and demographic information.,clean_transactions.csv,32778,14,transaction_id,1,3
+portfolio_holdings,Portfolio securities held by mutual fund schemes.,clean_portfolio_holdings.csv,322,8,"amfi_code, stock_symbol",1,2
+benchmark_indices,Historical benchmark index information.,clean_benchmark_indices.csv,8050,3,"date, index_name",0,2

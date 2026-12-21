@@ -1,0 +1,11 @@
+﻿Table,CSV Records,Database Records,Difference,SQL Columns,Primary Key,Status
+fund_master,40,40,0,15,True,PASS
+nav_history,46000,46000,0,3,True,PASS
+aum_by_fund_house,90,90,0,5,True,PASS
+monthly_sip_inflows,48,48,0,6,True,PASS
+category_inflows,144,144,0,3,True,PASS
+industry_folio_count,21,21,0,6,True,PASS
+scheme_performance,40,40,0,19,True,PASS
+investor_transactions,32778,32778,0,14,True,PASS
+portfolio_holdings,322,322,0,8,True,PASS
+benchmark_indices,8050,8050,0,3,True,PASS
