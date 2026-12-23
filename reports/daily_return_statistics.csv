@@ -1,0 +1,11 @@
+Fund_Label,Mean_Daily_Return_Pct,Median_Daily_Return_Pct,Daily_Volatility_Pct,Minimum_Return_Pct,Maximum_Return_Pct,Positive_Return_Days,Negative_Return_Days,Zero_Return_Days,Valid_Return_Records,scheme_name,fund_house,category
+F01,0.08517723,0.08082146,0.91771115,-3.81213537,3.39559925,610,539,0,1149,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,Equity
+F02,0.02749789,0.02513443,0.87880906,-2.33833941,3.36258793,592,557,0,1149,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,Equity
+F03,0.05222511,0.04321176,0.90420818,-3.66764677,2.93623449,607,542,0,1149,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,Equity
+F04,0.01415993,-0.00700594,0.91644635,-2.47441950,3.21449948,570,579,0,1149,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity
+F05,0.06975954,0.05841609,0.87463735,-2.59001942,2.70644613,604,545,0,1149,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,Equity
+F06,0.05220153,0.05820532,0.84813941,-2.37785763,2.85795419,604,545,0,1149,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,Equity
+F07,0.10736754,0.12892521,0.89411948,-2.94509699,3.00248956,643,506,0,1149,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Equity
+F08,0.08652260,0.09691161,0.89126242,-2.84902629,2.82179481,617,532,0,1149,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Equity
+F09,0.02222683,0.02262966,0.24990144,-0.76903949,0.81626016,612,537,0,1149,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,Debt
+F10,0.06741588,0.06317905,0.80863158,-2.11044599,2.55650867,612,537,0,1149,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,Equity

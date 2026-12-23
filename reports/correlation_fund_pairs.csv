@@ -1,0 +1,46 @@
+Fund_1,Fund_2,Scheme_1,Scheme_2,Category_1,Category_2,Pair_Type,Correlation,Absolute_Correlation,Strength,Direction,Common_Return_Dates,Rank
+F05,F09,ICICI Pru Bluechip Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0713603986,0.0713603986,Very Weak,Positive,1149,1
+F01,F02,ABSL Frontline Equity Fund - Regular - Growth,Axis Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0569524821,0.0569524821,Very Weak,Positive,1149,2
+F02,F06,Axis Bluechip Fund - Regular - Growth,Kotak Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0559355544,0.0559355544,Very Weak,Positive,1149,3
+F03,F10,DSP Top 100 Equity Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0395160704,0.0395160704,Very Weak,Positive,1149,4
+F02,F05,Axis Bluechip Fund - Regular - Growth,ICICI Pru Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0392505040,0.0392505040,Very Weak,Positive,1149,5
+F01,F09,ABSL Frontline Equity Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0355659634,0.0355659634,Very Weak,Positive,1149,6
+F03,F04,DSP Top 100 Equity Fund - Regular - Growth,HDFC Top 100 Fund - Regular Plan - Growth,Equity,Equity,Equity - Equity,0.0351920745,0.0351920745,Very Weak,Positive,1149,7
+F07,F10,Mirae Asset Large Cap Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0337767408,0.0337767408,Very Weak,Positive,1149,8
+F02,F08,Axis Bluechip Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0320576434,0.0320576434,Very Weak,Positive,1149,9
+F04,F05,HDFC Top 100 Fund - Regular Plan - Growth,ICICI Pru Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0318147765,0.0318147765,Very Weak,Positive,1149,10
+F01,F04,ABSL Frontline Equity Fund - Regular - Growth,HDFC Top 100 Fund - Regular Plan - Growth,Equity,Equity,Equity - Equity,0.0277466364,0.0277466364,Very Weak,Positive,1149,11
+F03,F05,DSP Top 100 Equity Fund - Regular - Growth,ICICI Pru Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0232004065,0.0232004065,Very Weak,Positive,1149,12
+F02,F09,Axis Bluechip Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0218232049,0.0218232049,Very Weak,Positive,1149,13
+F01,F03,ABSL Frontline Equity Fund - Regular - Growth,DSP Top 100 Equity Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0216223095,0.0216223095,Very Weak,Positive,1149,14
+F02,F03,Axis Bluechip Fund - Regular - Growth,DSP Top 100 Equity Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0185435150,0.0185435150,Very Weak,Positive,1149,15
+F01,F05,ABSL Frontline Equity Fund - Regular - Growth,ICICI Pru Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0139794860,0.0139794860,Very Weak,Positive,1149,16
+F06,F09,Kotak Bluechip Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0123471055,0.0123471055,Very Weak,Positive,1149,17
+F02,F10,Axis Bluechip Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0087312455,0.0087312455,Very Weak,Positive,1149,18
+F02,F04,Axis Bluechip Fund - Regular - Growth,HDFC Top 100 Fund - Regular Plan - Growth,Equity,Equity,Equity - Equity,0.0076779567,0.0076779567,Very Weak,Positive,1149,19
+F03,F09,DSP Top 100 Equity Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0058425279,0.0058425279,Very Weak,Positive,1149,20
+F07,F09,Mirae Asset Large Cap Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,0.0050256993,0.0050256993,Very Weak,Positive,1149,21
+F04,F07,HDFC Top 100 Fund - Regular Plan - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0022644092,0.0022644092,Very Weak,Positive,1149,22
+F05,F08,ICICI Pru Bluechip Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0018392504,0.0018392504,Very Weak,Positive,1149,23
+F01,F10,ABSL Frontline Equity Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,0.0015699606,0.0015699606,Very Weak,Positive,1149,24
+F08,F10,Nippon India Large Cap Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0002852901,0.0002852901,Very Weak,Negative,1149,25
+F02,F07,Axis Bluechip Fund - Regular - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0009908258,0.0009908258,Very Weak,Negative,1149,26
+F08,F09,Nippon India Large Cap Fund - Regular - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,-0.0048696924,0.0048696924,Very Weak,Negative,1149,27
+F01,F08,ABSL Frontline Equity Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0054321183,0.0054321183,Very Weak,Negative,1149,28
+F06,F10,Kotak Bluechip Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0063254589,0.0063254589,Very Weak,Negative,1149,29
+F03,F07,DSP Top 100 Equity Fund - Regular - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0167709064,0.0167709064,Very Weak,Negative,1149,30
+F07,F08,Mirae Asset Large Cap Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0168856821,0.0168856821,Very Weak,Negative,1149,31
+F03,F06,DSP Top 100 Equity Fund - Regular - Growth,Kotak Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0179922657,0.0179922657,Very Weak,Negative,1149,32
+F01,F07,ABSL Frontline Equity Fund - Regular - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0216438739,0.0216438739,Very Weak,Negative,1149,33
+F04,F09,HDFC Top 100 Fund - Regular Plan - Growth,SBI Magnum Gilt Fund - Regular Plan - Growth,Equity,Debt,Debt - Equity,-0.0225213429,0.0225213429,Very Weak,Negative,1149,34
+F05,F07,ICICI Pru Bluechip Fund - Regular - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0249317462,0.0249317462,Very Weak,Negative,1149,35
+F05,F10,ICICI Pru Bluechip Fund - Regular - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0257514608,0.0257514608,Very Weak,Negative,1149,36
+F05,F06,ICICI Pru Bluechip Fund - Regular - Growth,Kotak Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0261887769,0.0261887769,Very Weak,Negative,1149,37
+F04,F06,HDFC Top 100 Fund - Regular Plan - Growth,Kotak Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0265749414,0.0265749414,Very Weak,Negative,1149,38
+F06,F07,Kotak Bluechip Fund - Regular - Growth,Mirae Asset Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0265822209,0.0265822209,Very Weak,Negative,1149,39
+F04,F08,HDFC Top 100 Fund - Regular Plan - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0267808326,0.0267808326,Very Weak,Negative,1149,40
+F01,F06,ABSL Frontline Equity Fund - Regular - Growth,Kotak Bluechip Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0277865546,0.0277865546,Very Weak,Negative,1149,41
+F06,F08,Kotak Bluechip Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0470188603,0.0470188603,Very Weak,Negative,1149,42
+F09,F10,SBI Magnum Gilt Fund - Regular Plan - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Debt,Equity,Debt - Equity,-0.0479443354,0.0479443354,Very Weak,Negative,1149,43
+F03,F08,DSP Top 100 Equity Fund - Regular - Growth,Nippon India Large Cap Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0732474962,0.0732474962,Very Weak,Negative,1149,44
+F04,F10,HDFC Top 100 Fund - Regular Plan - Growth,UTI Nifty 50 Index Fund - Regular - Growth,Equity,Equity,Equity - Equity,-0.0935325051,0.0935325051,Very Weak,Negative,1149,45

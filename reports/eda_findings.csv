@@ -1,0 +1,11 @@
+﻿Finding_ID,Finding,Chart_Reference
+1,"During 2023, the 40 mutual fund schemes recorded an average annual NAV return of 19.21%, with 34 schemes (85.00%) generating positive returns.",02_bull_run_2023.png
+2,"Kotak Bluechip Fund - Regular - Growth recorded the highest 2023 NAV return of 58.49%, compared with the lowest return of -21.21%.",02_bull_run_2023.png
+3,"During 2024, the average maximum drawdown across 40 schemes was -11.61%, while DSP Small Cap Fund - Regular - Growth experienced the largest decline of 31.11% from its within-year peak.",03_market_correction_2024.png
+4,"As of 31 December 2025, SBI Mutual Fund ranked first among the 10 analysed fund houses with an AUM of ₹12.50 lakh crore, representing 19.92% of their combined AUM.",04_aum_growth_analysis.png
+5,"Monthly SIP inflows increased by 169.18% from ₹11,517 crore in January 2022 to a period peak of ₹31,002 crore in December 2025.",05_sip_inflow_analysis.png
+6,"During FY 2024–25, Liquid recorded the highest cumulative net inflow of ₹451,275.00 crore, accounting for 48.41% of combined net inflows across the 12 analysed mutual fund categories.",08_category_inflow_heatmap.png
+7,"Investors aged 26-35 formed the largest age group, representing 40.66% of the 5,000 unique investors in the dataset, with 2,033 investors.",09_investor_age_distribution.png
+8,"Madhya Pradesh recorded the highest SIP investment contribution at 9.52%, while the top five states collectively accounted for 44.30% of total SIP investments in the dataset.",12_state_wise_sip_investment.png
+9,"Mutual fund folios increased from 13.26 crore in January 2022 to 26.12 crore in December 2025, representing an overall growth of 96.98% and a CAGR of 18.90%.",14_folio_growth_analysis.png
+10,"As of 31 December 2025, Banking represented 19.18% of average recorded sector allocation across 34 equity mutual fund schemes, while Banking, IT and Pharma together accounted for 44.56%.",16_sector_allocation_donut.png

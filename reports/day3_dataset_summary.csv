@@ -1,0 +1,11 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows,Memory (MB)
+clean_aum_by_fund_house.csv,90,5,0,0,0.01
+clean_benchmark_indices.csv,8050,3,0,0,0.97
+clean_category_inflows.csv,144,3,0,0,0.02
+clean_fund_master.csv,40,15,0,0,0.03
+clean_industry_folio_count.csv,21,6,0,0,0.0
+clean_monthly_sip_inflows.csv,48,6,12,0,0.0
+clean_nav.csv,46000,3,0,0,5.35
+clean_performance.csv,40,19,0,0,0.02
+clean_portfolio_holdings.csv,322,8,0,0,0.1
+clean_transactions.csv,32778,13,0,0,19.66

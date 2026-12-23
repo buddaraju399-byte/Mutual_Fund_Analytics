@@ -1,0 +1,17 @@
+Chart_Number,File_Name,Width,Height,DPI,File_Size_MB,Status
+1,01_nav_trend_analysis.png,5968,3265,300,1.479,PASSED
+2,02_bull_run_2023.png,4753,4789,300,0.779,PASSED
+3,03_market_correction_2024.png,4754,4789,300,0.782,PASSED
+4,04_aum_growth_analysis.png,5963,2960,300,0.333,PASSED
+5,05_sip_inflow_analysis.png,4766,2365,300,0.324,PASSED
+6,06_active_sip_accounts.png,4763,2365,300,0.277,PASSED
+7,07_new_sip_registrations.png,5663,2324,300,0.276,PASSED
+8,08_category_inflow_heatmap.png,5785,3531,300,0.708,PASSED
+9,09_investor_age_distribution.png,3878,2661,300,0.282,PASSED
+10,10_sip_amount_by_age_group.png,4766,2662,300,0.285,PASSED
+11,11_investor_gender_distribution.png,3860,2660,300,0.194,PASSED
+12,12_state_wise_sip_investment.png,4764,2959,300,0.305,PASSED
+13,13_t30_vs_b30_distribution.png,4163,2660,300,0.245,PASSED
+14,14_folio_growth_analysis.png,5064,2678,300,0.408,PASSED
+15,15_nav_return_correlation_heatmap.png,5824,3658,300,0.755,PASSED
+16,16_sector_allocation_donut.png,5151,3370,300,0.56,PASSED

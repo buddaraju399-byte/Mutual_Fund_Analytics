@@ -1,0 +1,41 @@
+amfi_code,Scheme_Name,Fund_House,Category,Opening_Date,Closing_Date,Opening_NAV,Closing_NAV,Minimum_NAV,Maximum_NAV,Trading_Days,Previous_Date,Previous_NAV,Return_2023_Pct,Performance,Rank
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,Equity,2023-01-02,2023-12-29,276.3404,430.3643,269.8095,430.3643,260,2022-12-30,271.5398,58.4903,Positive,1
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Equity,2023-01-02,2023-12-29,53.1963,80.4952,53.1963,81.7441,260,2022-12-30,52.9559,52.0042,Positive,2
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,Equity,2023-01-02,2023-12-29,128.6413,196.5642,123.3764,221.5069,260,2022-12-30,130.5978,50.5111,Positive,3
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,Equity,2023-01-02,2023-12-29,91.6525,136.2917,82.4623,144.3415,260,2022-12-30,91.2601,49.3442,Positive,4
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,Equity,2023-01-02,2023-12-29,58.0142,86.954,57.5984,89.8173,260,2022-12-30,58.4228,48.8357,Positive,5
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,Equity,2023-01-02,2023-12-29,68.4623,99.8039,68.4623,100.8336,260,2022-12-30,67.6301,47.5732,Positive,6
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,Equity,2023-01-02,2023-12-29,73.7456,105.6805,73.7456,107.4101,260,2022-12-30,74.2374,42.3548,Positive,7
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,Equity,2023-01-02,2023-12-29,122.8864,169.4494,122.8864,172.862,260,2022-12-30,124.1375,36.5014,Positive,8
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,Equity,2023-01-02,2023-12-29,211.6281,284.2978,184.017,287.6341,260,2022-12-30,208.7604,36.1838,Positive,9
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,Equity,2023-01-02,2023-12-29,66.7892,88.8623,64.0297,88.8623,260,2022-12-30,66.6574,33.312,Positive,10
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,Equity,2023-01-02,2023-12-29,111.1414,147.2883,108.1814,147.2883,260,2022-12-30,110.7267,33.0197,Positive,11
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,Equity,2023-01-02,2023-12-29,168.1792,224.1141,167.3993,230.3686,260,2022-12-30,168.7666,32.7953,Positive,12
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,Equity,2023-01-02,2023-12-29,637.3424,843.8509,629.4406,857.869,260,2022-12-30,635.4862,32.7882,Positive,13
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,Equity,2023-01-02,2023-12-29,100.597,129.7214,99.742,131.2304,260,2022-12-30,101.2476,28.1229,Positive,14
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity,2023-01-02,2023-12-29,470.8644,597.2339,470.8644,597.2339,260,2022-12-30,470.8654,26.8375,Positive,15
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,Equity,2023-01-02,2023-12-29,116.5985,142.6731,111.8003,149.9658,260,2022-12-30,115.9894,23.0053,Positive,16
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,Equity,2023-01-02,2023-12-29,41.6793,49.9419,39.4877,54.5401,260,2022-12-30,41.9677,19.0008,Positive,17
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,Equity,2023-01-02,2023-12-29,117.3502,139.165,117.3502,155.2454,260,2022-12-30,118.8724,17.0709,Positive,18
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,Equity,2023-01-02,2023-12-29,36.1961,42.5718,33.0339,42.8049,260,2022-12-30,36.4631,16.7531,Positive,19
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,Equity,2023-01-02,2023-12-29,235.4158,268.769,222.7329,277.8107,260,2022-12-30,233.2125,15.2464,Positive,20
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,Equity,2023-01-02,2023-12-29,62.4979,71.8209,59.4887,77.51,260,2022-12-30,62.9784,14.0405,Positive,21
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,Equity,2023-01-02,2023-12-29,339.9032,386.905,328.2234,392.2664,260,2022-12-30,340.5945,13.597,Positive,22
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,Equity,2023-01-02,2023-12-29,45.8092,52.0636,45.2284,54.8362,260,2022-12-30,46.2415,12.5906,Positive,23
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,Equity,2023-01-02,2023-12-29,52.227,58.094,48.783,63.8474,260,2022-12-30,52.3861,10.8958,Positive,24
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,Debt,2023-01-02,2023-12-29,44.1262,48.7398,43.6773,48.8646,260,2022-12-30,44.1665,10.3547,Positive,25
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,Equity,2023-01-02,2023-12-29,171.1515,189.0099,168.3969,202.5238,260,2022-12-30,173.116,9.1811,Positive,26
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,Debt,2023-01-02,2023-12-29,305.5533,327.5327,305.431,327.5756,260,2022-12-30,305.5667,7.1886,Positive,27
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,Debt,2023-01-02,2023-12-29,3419.8712,3658.7703,3419.8712,3658.7703,260,2022-12-30,3417.6992,7.0536,Positive,28
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,Debt,2023-01-02,2023-12-29,333.2238,353.6277,333.2238,353.6277,260,2022-12-30,333.0072,6.1922,Positive,29
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,Equity,2023-01-02,2023-12-29,360.8558,384.8018,352.7259,405.2729,260,2022-12-30,363.4752,5.8674,Positive,30
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,Equity,2023-01-02,2023-12-29,120.0897,126.5256,117.198,134.8349,260,2022-12-30,119.6645,5.7336,Positive,31
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,Debt,2023-01-02,2023-12-29,27.5147,28.387,27.5108,28.7494,260,2022-12-30,27.5209,3.1471,Positive,32
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,Equity,2023-01-02,2023-12-29,55.1447,55.9646,50.0239,62.7459,260,2022-12-30,54.7699,2.1813,Positive,33
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,Equity,2023-01-02,2023-12-29,102.6502,99.5927,96.4058,123.6143,260,2022-12-30,99.408,0.1858,Positive,34
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,Equity,2023-01-02,2023-12-29,69.539,67.7764,62.0242,80.0837,260,2022-12-30,68.7199,-1.373,Negative,35
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,Equity,2023-01-02,2023-12-29,77.8305,75.6065,74.2187,96.4315,260,2022-12-30,77.0776,-1.9086,Negative,36
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Equity,2023-01-02,2023-12-29,95.8427,92.8839,90.2735,101.8496,260,2022-12-30,95.6965,-2.9391,Negative,37
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,Debt,2023-01-02,2023-12-29,33.7821,32.0807,32.0322,34.1748,260,2022-12-30,33.6722,-4.7265,Negative,38
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,Equity,2023-01-02,2023-12-29,80.7035,74.5845,72.0668,83.6992,260,2022-12-30,80.6134,-7.4788,Negative,39
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,Equity,2023-01-02,2023-12-29,150.2051,120.9509,95.3013,165.7647,260,2022-12-30,153.5064,-21.2079,Negative,40

@@ -1,0 +1,11 @@
+amfi_code,scheme_name,fund_house,category,sub_category,plan,NAV_Records,Unique_Dates,First_Date,Last_Date,Minimum_NAV,Maximum_NAV,Average_NAV,NAV_Standard_Deviation,Coverage_Pct,Eligible,Fund_Label
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,297.079500,808.098200,435.975472,120.403930,100.000000,True,F01
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,35.128800,56.698700,48.021952,5.170793,100.000000,True,F02
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,296.950500,658.504200,439.176645,94.000878,100.000000,True,F03
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,411.175900,669.723600,566.191221,61.482668,100.000000,True,F04
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,55.398300,118.871300,89.681075,17.416168,100.000000,True,F05
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,246.658500,484.629200,355.078750,65.730228,100.000000,True,F06
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,70.251400,251.655700,136.480609,54.487473,100.000000,True,F07
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Equity,Large Cap,Regular,1150,1150,2022-01-03,2026-05-29,42.803300,114.438500,73.629655,17.296667,100.000000,True,F08
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,Debt,Gilt,Regular,1150,1150,2022-01-03,2026-05-29,41.796200,55.221100,48.570406,3.973375,100.000000,True,F09
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,Equity,Index,Regular,1150,1150,2022-01-03,2026-05-29,83.599900,187.929500,128.493803,28.673846,100.000000,True,F10

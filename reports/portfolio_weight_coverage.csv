@@ -1,0 +1,35 @@
+amfi_code,scheme_name,fund_house,sub_category,Holding_Count,Unique_Stocks,Unique_Sectors,Total_Weight_Pct,Minimum_Weight_Pct,Maximum_Weight_Pct,Average_Weight_Pct,Total_Market_Value_Cr,Weight_Difference_Pct,Coverage_Status
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Large Cap,8,8,6,100.020000,4.440000,30.440000,12.502500,8614.350000,-0.020000,Near Full Coverage
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,Mid Cap,8,8,7,100.020000,4.960000,23.460000,12.502500,4869.310000,-0.020000,Near Full Coverage
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,Value,9,9,7,100.020000,1.730000,21.470000,11.113333,9865.870000,-0.020000,Near Full Coverage
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,Large Cap,10,10,7,100.010000,3.880000,22.440000,10.001000,13663.820000,-0.010000,Near Full Coverage
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,Large Cap,11,11,8,100.010000,3.810000,17.370000,9.091818,12844.500000,-0.010000,Near Full Coverage
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,Large Cap,10,10,7,100.010000,3.540000,19.020000,10.001000,9685.280000,-0.010000,Near Full Coverage
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,Large Cap,11,11,7,100.010000,5.190000,17.880000,9.091818,8183.780000,-0.010000,Near Full Coverage
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,Mid Cap,9,9,6,100.010000,3.880000,23.170000,11.112222,10147.790000,-0.010000,Near Full Coverage
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,Flexi Cap,10,10,6,100.010000,4.070000,19.730000,10.001000,11535.150000,-0.010000,Near Full Coverage
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,Large Cap,10,10,8,100.000000,3.390000,25.900000,10.000000,6620.930000,0.000000,Near Full Coverage
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,Mid Cap,9,9,7,100.000000,4.660000,26.070000,11.111111,7583.030000,0.000000,Near Full Coverage
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,Large Cap,10,10,8,100.000000,2.570000,20.220000,10.000000,8468.550000,0.000000,Near Full Coverage
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,Large Cap,8,8,7,100.000000,5.680000,20.690000,12.500000,9624.290000,0.000000,Near Full Coverage
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,Small Cap,8,8,7,100.000000,3.240000,28.250000,12.500000,10438.590000,0.000000,Near Full Coverage
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,Large Cap,10,10,8,100.000000,3.210000,18.220000,10.000000,5717.740000,0.000000,Near Full Coverage
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,Small Cap,10,10,8,100.000000,3.130000,13.590000,10.000000,9750.090000,0.000000,Near Full Coverage
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,Large Cap,11,11,7,100.000000,3.270000,20.730000,9.090909,11787.880000,0.000000,Near Full Coverage
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,Index,9,9,8,100.000000,1.380000,28.950000,11.111111,7309.010000,0.000000,Near Full Coverage
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,Mid Cap,9,9,7,100.000000,5.270000,22.840000,11.111111,8756.370000,0.000000,Near Full Coverage
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,Mid Cap,8,8,6,100.000000,6.390000,22.830000,12.500000,8861.560000,0.000000,Near Full Coverage
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,Small Cap,12,12,9,100.000000,1.790000,19.710000,8.333333,14581.810000,0.000000,Near Full Coverage
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,Large Cap,8,8,7,100.000000,5.020000,19.040000,12.500000,6981.700000,0.000000,Near Full Coverage
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,Flexi Cap,10,10,9,100.000000,2.550000,19.940000,10.000000,11130.850000,0.000000,Near Full Coverage
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,Small Cap,11,11,8,99.990000,4.770000,17.800000,9.090000,10203.150000,0.010000,Near Full Coverage
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,Small Cap,8,8,6,99.990000,2.700000,35.070000,12.498750,6446.710000,0.010000,Near Full Coverage
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,Index/ETF,8,8,6,99.990000,6.110000,17.850000,12.498750,9182.910000,0.010000,Near Full Coverage
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,Large & Mid Cap,8,8,6,99.990000,5.190000,28.610000,12.498750,7787.690000,0.010000,Near Full Coverage
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,Small Cap,12,12,7,99.990000,3.020000,16.500000,8.332500,13184.810000,0.010000,Near Full Coverage
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,Large Cap,10,10,7,99.990000,0.990000,38.180000,9.999000,10958.500000,0.010000,Near Full Coverage
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,Mid Cap,10,10,8,99.990000,3.720000,19.500000,9.999000,11311.930000,0.010000,Near Full Coverage
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,Large Cap,9,9,7,99.990000,3.190000,18.280000,11.110000,8573.920000,0.010000,Near Full Coverage
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Large Cap,8,8,6,99.990000,8.490000,22.930000,12.498750,11502.670000,0.010000,Near Full Coverage
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,Mid Cap,11,11,10,99.980000,2.030000,18.990000,9.089091,11520.600000,0.020000,Near Full Coverage
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,ELSS,9,9,7,99.980000,2.610000,25.530000,11.108889,7153.480000,0.020000,Near Full Coverage
