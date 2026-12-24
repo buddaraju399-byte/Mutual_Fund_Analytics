@@ -1,0 +1,15 @@
+﻿chart_name,format,width,height,dpi,size_kb,status,details
+daily_return_distribution.png,PNG,4761,2674,300,339.84,PASSED,Image integrity checked
+cagr_top10_comparison.png,PNG,5091,3253,300,435.59,PASSED,Image integrity checked
+sharpe_top10.png,PNG,4765,2963,300,353.46,PASSED,Image integrity checked
+sharpe_vs_sortino.png,PNG,5092,3253,300,359.78,PASSED,Image integrity checked
+alpha_beta_scatter.png,PNG,4762,2963,300,305.26,PASSED,Image integrity checked
+ols_regression_example.png,PNG,4460,2963,300,659.02,PASSED,Image integrity checked
+fund_scorecard_top10.png,PNG,5071,2963,300,300.93,PASSED,Image integrity checked
+scorecard_contributions.png,PNG,5371,3253,300,425.57,PASSED,Image integrity checked
+fund_house_scorecard.png,PNG,4764,2963,300,272.66,PASSED,Image integrity checked
+benchmark_chart.png,PNG,5870,3269,300,1274.72,PASSED,Image integrity checked
+tracking_error_comparison.png,PNG,5254,2963,300,256.23,PASSED,Image integrity checked
+benchmark_outperformance.png,PNG,5255,2963,300,253.29,PASSED,Image integrity checked
+drawdown_recovery_analysis.png,PNG,5079,2963,300,570.28,PASSED,Image integrity checked
+maximum_drawdown_top10.png,PNG,4793,2963,300,324.92,PASSED,Image integrity checked

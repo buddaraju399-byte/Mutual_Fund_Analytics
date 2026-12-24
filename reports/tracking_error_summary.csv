@@ -1,0 +1,3 @@
+﻿benchmark,total_funds,average_tracking_error_pct,minimum_tracking_error_pct,maximum_tracking_error_pct,outperforming_funds,underperforming_funds
+NIFTY100,5,20.78899974118877,18.729903509098154,23.266121743560642,5,0
+NIFTY50,5,20.836295514428404,18.821141286440056,22.84469172631018,5,0

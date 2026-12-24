@@ -1,0 +1,18 @@
+Metric,Value
+Total Observations,45960.0
+Mean Daily Return (%),0.06310517590547711
+Median Daily Return (%),0.03402087746056104
+Standard Deviation (%),1.0290414788248918
+Minimum Return (%),-5.810201394918913
+Maximum Return (%),6.471309359097144
+1st Percentile (%),-2.59819409796645
+5th Percentile (%),-1.6254134340517206
+25th Percentile (%),-0.5042107814341251
+75th Percentile (%),0.6323757088522175
+95th Percentile (%),1.7841942796868486
+99th Percentile (%),2.761652005735896
+Skewness,0.04267782126850104
+Excess Kurtosis,1.3673122332240235
+Positive Return Days (%),54.49086161879896
+Negative Return Days (%),45.49608355091384
+Zero Return Days (%),0.013054830287206266

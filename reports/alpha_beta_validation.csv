@@ -1,0 +1,27 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Matched Fund Observations,45960,45960,PASSED
+Unmatched Observations,0,0,PASSED
+Benchmark Name,NIFTY100,NIFTY100,PASSED
+Missing Alpha Values,0,0,PASSED
+Missing Beta Values,0,0,PASSED
+Infinite Alpha Values,0,0,PASSED
+Infinite Beta Values,0,0,PASSED
+Valid R-Squared Range,True,True,PASSED
+Valid Correlation Range,True,True,PASSED
+Valid Beta P-Values,True,True,PASSED
+Annualised Alpha Formula,True,True,PASSED
+NumPy Validation Passed,40,40,PASSED
+NumPy Validation Failed,0,0,PASSED
+Maximum Alpha Error Within Tolerance,True,True,PASSED
+Maximum Beta Error Within Tolerance,True,True,PASSED
+Maximum R-Squared Error Within Tolerance,True,True,PASSED
+Missing Alpha Rankings,0,0,PASSED
+Alpha Ranking Order,True,True,PASSED
+Category Coverage,40,40,PASSED
+CSV Export Records,40,40,PASSED
+Alpha Export Match,True,True,PASSED
+Beta Export Match,True,True,PASSED
+Combined Performance Records,40,40,PASSED
+Chart Validation,True,True,PASSED

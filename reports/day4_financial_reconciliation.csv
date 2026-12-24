@@ -1,0 +1,12 @@
+﻿source_file,metric,total_schemes,matching_values,mismatched_values,maximum_absolute_error,status
+cagr_report.csv,cagr_1yr_pct,40,40,0,0.0,PASSED
+cagr_report.csv,cagr_3yr_pct,40,40,0,0.0,PASSED
+sharpe_values.csv,sharpe_ratio,40,40,0,0.0,PASSED
+sharpe_values.csv,annualised_volatility_pct,40,40,0,0.0,PASSED
+sortino_values.csv,sortino_ratio,40,40,0,0.0,PASSED
+sortino_values.csv,annualised_downside_volatility_pct,40,40,0,0.0,PASSED
+alpha_beta.csv,annualised_alpha_pct,40,40,0,0.0,PASSED
+alpha_beta.csv,beta,40,40,0,0.0,PASSED
+alpha_beta.csv,r_squared,40,40,0,0.0,PASSED
+max_drawdown.csv,max_drawdown_pct,40,40,0,0.0,PASSED
+max_drawdown.csv,drawdown_magnitude_pct,40,40,0,0.0,PASSED

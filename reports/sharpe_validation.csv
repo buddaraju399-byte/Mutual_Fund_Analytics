@@ -1,0 +1,20 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Valid Daily Observations,45960,45960,PASSED
+Risk-Free Rate,0.065,0.065,PASSED
+Trading Days,252,252,PASSED
+Risk-Free Conversion,True,True,PASSED
+Zero Volatility Schemes,0,0,PASSED
+Missing Sharpe Ratios,0,0,PASSED
+Infinite Sharpe Ratios,0,0,PASSED
+NumPy Validation Passed,40,40,PASSED
+NumPy Validation Failed,0,0,PASSED
+Annualisation Formula Check,True,True,PASSED
+Missing Rankings,0,0,PASSED
+Ranking Order Correct,True,True,PASSED
+Category Coverage,40,40,PASSED
+CSV Export Records,40,40,PASSED
+CSV Values Matched,True,True,PASSED
+Chart Format,PNG,PNG,PASSED
+Chart DPI Verified,True,True,PASSED

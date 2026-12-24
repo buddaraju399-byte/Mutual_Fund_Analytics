@@ -1,0 +1,3 @@
+﻿category,total_schemes,average_max_drawdown_pct,median_max_drawdown_pct,deepest_drawdown_pct,smallest_loss_drawdown_pct,average_decline_days,longest_decline_days,recovered_schemes,unrecovered_schemes
+Debt,6,-2.8882714991188774,-2.2352568135417634,-8.316361763638703,-0.09773140045925555,109.5,365,6,0
+Equity,34,-20.517247279034063,-17.49384462567226,-52.57422117012851,-10.85986215250232,231.23529411764707,1015,30,4

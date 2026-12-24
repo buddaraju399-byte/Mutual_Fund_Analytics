@@ -1,0 +1,244 @@
+===========================================================================
+BLUESTOCK FINTECH
+MUTUAL FUND ANALYTICS CAPSTONE
+DAY 4 - PERFORMANCE ANALYTICS
+FINAL COMPLETION REPORT
+===========================================================================
+Generated: 24 December 2026, 18:49:24
+Analysis End Date: 29 May 2026
+
+===========================================================================
+1. PROJECT OVERVIEW
+===========================================================================
+Total Analytical Tasks: 8
+Analytical Tasks Executed: 8/8
+Tasks With Data Limitations: 1
+Mutual Fund Schemes: 40
+Fund Houses: 10
+Fund Categories: 2
+Historical NAV Records: 46,000
+Valid Daily Returns: 45,960
+Annual Risk-Free Rate: 6.5%
+Trading Days Per Year: 252
+
+===========================================================================
+2. ANALYTICAL TASK COMPLETION
+===========================================================================
+ task                     analysis                             deliverable                    status
+    1 Daily and Annualised Returns                    returns_computed.csv                 COMPLETED
+    2                CAGR Analysis                         cagr_report.csv COMPLETED_WITH_LIMITATION
+    3                 Sharpe Ratio                       sharpe_values.csv                 COMPLETED
+    4                Sortino Ratio                      sortino_values.csv                 COMPLETED
+    5    Alpha and Beta Regression                          alpha_beta.csv                 COMPLETED
+    6             Maximum Drawdown                        max_drawdown.csv                 COMPLETED
+    7     Composite Fund Scorecard                      fund_scorecard.csv                 COMPLETED
+    8         Benchmark Comparison benchmark_chart.png; tracking_error.csv                 COMPLETED
+
+===========================================================================
+3. FINANCIAL PERFORMANCE STATISTICS
+===========================================================================
+                                       mean   median      min      max
+cagr_1yr_pct                        19.4285  17.4741 -42.7976  82.7761
+cagr_3yr_pct                        16.4147  18.2331 -11.7058  35.1118
+sharpe_ratio                         0.5815   0.6713  -0.5154   1.4625
+sortino_ratio                        1.0107   1.1724  -0.8600   2.4091
+annualised_alpha_pct                15.9085  16.2326   2.8969  30.3370
+beta                                -0.0020  -0.0001  -0.0670   0.1035
+r_squared                            0.0006   0.0003   0.0000   0.0028
+annualised_volatility_pct           14.9444  14.5582   0.4939  25.7973
+annualised_downside_volatility_pct   8.7438   8.5845   0.2327  15.1728
+max_drawdown_pct                   -17.8729 -16.3070 -52.5742  -0.0977
+expense_ratio_pct                    1.2370   1.4250   0.5500   1.6400
+composite_score                     50.0000  51.4744  11.4744  85.8974
+
+===========================================================================
+4. COMPOSITE SCORING METHODOLOGY
+===========================================================================
+Three-Year CAGR          : 30%
+Sharpe Ratio             : 25%
+Annualised Alpha         : 20%
+Expense Ratio (Inverse)  : 15%
+Drawdown Risk (Inverse)  : 10%
+Total Weight             : 100%
+Normalization            : Relative Rank (0-100)
+
+===========================================================================
+5. TOP FIVE COMPOSITE-RANKED FUNDS
+===========================================================================
+
+Rank 1: Mirae Asset Large Cap Fund - Regular - Growth
+Composite Score: 85.8974
+Three-Year CAGR: 34.00%
+Sharpe Ratio: 1.4625
+Sortino Ratio: 2.4091
+Annualised Alpha: 26.98%
+Maximum Drawdown: -11.27%
+
+Rank 2: ICICI Pru Midcap Fund - Regular - Growth
+Composite Score: 81.7949
+Three-Year CAGR: 31.78%
+Sharpe Ratio: 1.1906
+Sortino Ratio: 2.0473
+Annualised Alpha: 29.26%
+Maximum Drawdown: -18.19%
+
+Rank 3: Kotak Flexicap Fund - Regular - Growth
+Composite Score: 81.5385
+Three-Year CAGR: 29.58%
+Sharpe Ratio: 1.3194
+Sortino Ratio: 2.3873
+Annualised Alpha: 27.33%
+Maximum Drawdown: -12.97%
+
+Rank 4: HDFC Mid-Cap Opportunities Fund - Regular - Growth
+Composite Score: 80.2564
+Three-Year CAGR: 32.44%
+Sharpe Ratio: 1.1044
+Sortino Ratio: 1.8470
+Annualised Alpha: 27.20%
+Maximum Drawdown: -16.22%
+
+Rank 5: ICICI Pru Bluechip Fund - Direct - Growth
+Composite Score: 79.4872
+Three-Year CAGR: 32.49%
+Sharpe Ratio: 1.0406
+Sortino Ratio: 1.8300
+Annualised Alpha: 21.19%
+Maximum Drawdown: -12.59%
+
+===========================================================================
+6. LOWEST FIVE COMPOSITE SCORES
+===========================================================================
+ overall_rank                               scheme_name  composite_score
+           36     Axis Bluechip Fund - Regular - Growth          19.9359
+           37    ABSL Small Cap Fund - Regular - Growth          19.4231
+           38    Axis Small Cap Fund - Regular - Growth          14.4872
+           39 HDFC Top 100 Fund - Regular Plan - Growth          11.5385
+           40       UTI Mid Cap Fund - Regular - Growth          11.4744
+
+===========================================================================
+7. CATEGORY-WISE PERFORMANCE
+===========================================================================
+          total_schemes  average_score  average_cagr  average_sharpe  average_sortino  average_drawdown
+category                                                                                               
+Debt                  6        37.0299        5.7042         -0.0343           0.0046           -2.8883
+Equity               34        52.2888       18.3048          0.6902           1.1883          -20.5172
+
+===========================================================================
+8. BENCHMARK COMPARISON
+===========================================================================
+Comparison Start: 2023-05-29
+Comparison End: 2026-05-29
+Historical Observations: 785
+Selected Mutual Funds: 5
+Benchmark Indices: NIFTY50 and NIFTY100
+Total Tracking Error Calculations: 10
+
+Benchmark: NIFTY50
+Average Tracking Error: 20.8363%
+Outperforming Funds: 5/5
+
+Benchmark: NIFTY100
+Average Tracking Error: 20.7890%
+Outperforming Funds: 5/5
+
+===========================================================================
+9. KEY ANALYTICAL FINDINGS
+===========================================================================
+
+1. Annualised Returns
+The average annualised geometric return across 40 schemes was 16.09%. Individual annualised returns ranged from 1.13% to 31.51%.
+
+2. One-Year CAGR
+SBI Small Cap Fund - Regular Plan - Growth recorded the highest one-year CAGR of 82.78%. 36 of the 40 schemes generated positive one-year returns.
+
+3. Three-Year CAGR
+Axis Midcap Fund - Regular - Growth achieved the highest three-year CAGR of 35.11%. Axis Small Cap Fund - Regular - Growth recorded the lowest at -11.71%.
+
+4. Sharpe Ratio
+Mirae Asset Large Cap Fund - Regular - Growth recorded the highest annualised Sharpe ratio of 1.4625. 8 schemes recorded negative Sharpe ratios using the 6.5% annual risk-free rate assumption.
+
+5. Sortino Ratio
+Mirae Asset Large Cap Fund - Regular - Growth recorded the highest Sortino ratio of 2.4091 under the negative-return standard deviation method.
+
+6. Alpha Analysis
+SBI Small Cap Fund - Regular Plan - Growth recorded the highest annualised regression alpha of 30.34%. 40 schemes recorded positive regression alpha against NIFTY100.
+
+7. Beta and Market Sensitivity
+Nippon India Small Cap Fund - Regular - Growth recorded the highest beta of 0.1035. 0 schemes had beta above 1, indicating greater estimated sensitivity to NIFTY100 returns.
+
+8. Maximum Drawdown
+SBI Small Cap Fund - Direct Plan - Growth recorded the deepest maximum drawdown of -52.57%. ICICI Pru Liquid Fund - Regular - Growth recorded the smallest loss magnitude at -0.10%.
+
+9. Composite Fund Scorecard
+Mirae Asset Large Cap Fund - Regular - Growth achieved the highest composite score of 85.90/100. The lowest composite score was 11.47/100.
+
+10. Fund House Performance
+Mirae Asset MF recorded the highest average composite score of 70.38/100 among the 10 fund houses represented in the dataset.
+
+11. NIFTY50 Benchmark Comparison
+5 of the five selected funds outperformed NIFTY50 over the three-year comparison period. The benchmark cumulative return was -25.00%.
+
+12. NIFTY100 Benchmark Comparison
+5 of the five selected funds outperformed NIFTY100 over the three-year comparison period. The benchmark cumulative return was 28.53%.
+
+13. Tracking Error vs NIFTY50
+The average annualised tracking error against NIFTY50 was 20.84%. ICICI Pru Bluechip Fund - Direct - Growth recorded the lowest tracking error of 18.82%.
+
+14. Tracking Error vs NIFTY100
+The average annualised tracking error against NIFTY100 was 20.79%. ICICI Pru Bluechip Fund - Direct - Growth recorded the lowest tracking error of 18.73%.
+
+===========================================================================
+10. FINAL QUALITY ASSURANCE
+===========================================================================
+Required Deliverables Verified: 9/9
+Failed Deliverables: 0
+Financial Metrics Verified: 11
+Total Financial Comparisons: 440
+Matching Financial Values: 440
+Mismatched Financial Values: 0
+Reconciliation Accuracy: 100.00%
+Verified PNG Charts: 14
+Analytical Findings: 14
+Saved Prior Execution Errors: 0
+Notebook Structure Audit: PASSED
+Chart File Integrity Audit: PASSED
+
+===========================================================================
+11. METHODOLOGY AND LIMITATIONS
+===========================================================================
+
+1. Five-year calculated CAGR is unavailable due to insufficient historical NAV observations.
+
+2. Supplied five-year performance values are retained separately from calculated CAGR.
+
+3. Annualisation uses 252 trading days.
+
+4. The annual risk-free rate is assumed to be 6.5%.
+
+5. Sortino uses the sample standard deviation of negative daily returns.
+
+6. Alpha represents the annualised intercept from a raw-return regression against NIFTY100.
+
+7. NIFTY100 may not represent the risk exposure of debt-oriented mutual funds.
+
+8. Composite scores are relative to the supplied 40-scheme dataset.
+
+9. Benchmark comparison is retrospective and is not an out-of-sample investment backtest.
+
+10. Results describe the supplied capstone dataset and are not verified live-market performance.
+
+===========================================================================
+12. FINAL STATUS
+===========================================================================
+Analytical Execution: COMPLETED
+Required Deliverable Verification: PASSED
+Financial Reconciliation: PASSED
+Programmed Quality Assurance: PASSED
+Known Historical Data Limitation: DOCUMENTED
+Clean Kernel Rerun: PENDING FINAL CONFIRMATION
+GitHub Submission: PENDING
+
+===========================================================================
+END OF DAY 4 PERFORMANCE ANALYTICS REPORT
+===========================================================================

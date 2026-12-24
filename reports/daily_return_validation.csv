@@ -1,0 +1,18 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total NAV Records,46000,46000,PASSED
+Total Schemes,40,40,PASSED
+Valid Daily Returns,45960,45960,PASSED
+Expected Missing Returns,40,40,PASSED
+Unexpected Missing Returns,0,0,PASSED
+Infinite Returns,0,0,PASSED
+Invalid Returns,0,0,PASSED
+Minimum Returns Per Scheme,1149,1149,PASSED
+Maximum Returns Per Scheme,1149,1149,PASSED
+Formula Verification,True,True,PASSED
+Chronological Order,True,True,PASSED
+Annualised Return Records,40,40,PASSED
+NAV Reconciliation,40,40,PASSED
+CSV Export Records,46000,46000,PASSED
+CSV Return Values Matched,True,True,PASSED
+Chart Format,PNG,PNG,PASSED
+Chart DPI Verified,True,True,PASSED

@@ -1,0 +1,85 @@
+===========================================================================
+BLUESTOCK FINTECH
+MUTUAL FUND ANALYTICS CAPSTONE
+DAY 4 - PERFORMANCE ANALYTICS FINDINGS
+===========================================================================
+
+Analysis End Date: 29 May 2026
+Total Schemes: 40
+Total Analytical Findings: 14
+
+1. Annualised Returns
+------------------------------------------------------------
+The average annualised geometric return across 40 schemes was 16.09%. Individual annualised returns ranged from 1.13% to 31.51%.
+
+2. One-Year CAGR
+------------------------------------------------------------
+SBI Small Cap Fund - Regular Plan - Growth recorded the highest one-year CAGR of 82.78%. 36 of the 40 schemes generated positive one-year returns.
+
+3. Three-Year CAGR
+------------------------------------------------------------
+Axis Midcap Fund - Regular - Growth achieved the highest three-year CAGR of 35.11%. Axis Small Cap Fund - Regular - Growth recorded the lowest at -11.71%.
+
+4. Sharpe Ratio
+------------------------------------------------------------
+Mirae Asset Large Cap Fund - Regular - Growth recorded the highest annualised Sharpe ratio of 1.4625. 8 schemes recorded negative Sharpe ratios using the 6.5% annual risk-free rate assumption.
+
+5. Sortino Ratio
+------------------------------------------------------------
+Mirae Asset Large Cap Fund - Regular - Growth recorded the highest Sortino ratio of 2.4091 under the negative-return standard deviation method.
+
+6. Alpha Analysis
+------------------------------------------------------------
+SBI Small Cap Fund - Regular Plan - Growth recorded the highest annualised regression alpha of 30.34%. 40 schemes recorded positive regression alpha against NIFTY100.
+
+7. Beta and Market Sensitivity
+------------------------------------------------------------
+Nippon India Small Cap Fund - Regular - Growth recorded the highest beta of 0.1035. 0 schemes had beta above 1, indicating greater estimated sensitivity to NIFTY100 returns.
+
+8. Maximum Drawdown
+------------------------------------------------------------
+SBI Small Cap Fund - Direct Plan - Growth recorded the deepest maximum drawdown of -52.57%. ICICI Pru Liquid Fund - Regular - Growth recorded the smallest loss magnitude at -0.10%.
+
+9. Composite Fund Scorecard
+------------------------------------------------------------
+Mirae Asset Large Cap Fund - Regular - Growth achieved the highest composite score of 85.90/100. The lowest composite score was 11.47/100.
+
+10. Fund House Performance
+------------------------------------------------------------
+Mirae Asset MF recorded the highest average composite score of 70.38/100 among the 10 fund houses represented in the dataset.
+
+11. NIFTY50 Benchmark Comparison
+------------------------------------------------------------
+5 of the five selected funds outperformed NIFTY50 over the three-year comparison period. The benchmark cumulative return was -25.00%.
+
+12. NIFTY100 Benchmark Comparison
+------------------------------------------------------------
+5 of the five selected funds outperformed NIFTY100 over the three-year comparison period. The benchmark cumulative return was 28.53%.
+
+13. Tracking Error vs NIFTY50
+------------------------------------------------------------
+The average annualised tracking error against NIFTY50 was 20.84%. ICICI Pru Bluechip Fund - Direct - Growth recorded the lowest tracking error of 18.82%.
+
+14. Tracking Error vs NIFTY100
+------------------------------------------------------------
+The average annualised tracking error against NIFTY100 was 20.79%. ICICI Pru Bluechip Fund - Direct - Growth recorded the lowest tracking error of 18.73%.
+
+===========================================================================
+METHODOLOGY AND LIMITATIONS
+===========================================================================
+
+1. Five-year calculated CAGR is unavailable because the supplied NAV history is insufficient.
+
+2. The annual risk-free rate assumption is 6.5%.
+
+3. The annualisation convention uses 252 trading days.
+
+4. NIFTY100 is the common regression benchmark and may not adequately represent debt funds.
+
+5. Sortino uses the sample standard deviation of negative daily returns.
+
+6. Composite scores represent relative rankings within the supplied dataset.
+
+7. Benchmark comparisons use historically selected funds and are not out-of-sample backtests.
+
+8. Results describe the supplied capstone dataset and should not be interpreted as verified live-market performance.

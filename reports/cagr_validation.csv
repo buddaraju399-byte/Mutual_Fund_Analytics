@@ -1,0 +1,19 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Historical Coverage Records,120,120,PASSED
+1-Year CAGR Calculations,40,40,PASSED
+3-Year CAGR Calculations,40,40,PASSED
+Unavailable 5-Year CAGR,40,40,PASSED
+Valid Mathematical Calculations,80,80,PASSED
+Failed Mathematical Calculations,0,0,PASSED
+Duplicate Schemes,0,0,PASSED
+1-Year Ranking Available,40,40,PASSED
+3-Year Ranking Available,40,40,PASSED
+Ranking Order Correct,True,True,PASSED
+Category Coverage,40,40,PASSED
+Exported CSV Records,40,40,PASSED
+1-Year Export Match,True,True,PASSED
+3-Year Export Match,True,True,PASSED
+Chart Format,PNG,PNG,PASSED
+Chart DPI Verified,True,True,PASSED

@@ -1,0 +1,23 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Valid Daily Observations,45960,45960,PASSED
+Annual Risk-Free Rate,0.065,0.065,PASSED
+Trading Days,252,252,PASSED
+Negative Days Only,True,True,PASSED
+Observation Classification,45960,45960,PASSED
+Missing Downside Volatility,0,0,PASSED
+Zero Downside Volatility,0,0,PASSED
+Missing Sortino Ratios,0,0,PASSED
+Infinite Sortino Ratios,0,0,PASSED
+NumPy Validation Passed,40,40,PASSED
+NumPy Validation Failed,0,0,PASSED
+Annualisation Formula,True,True,PASSED
+Sharpe and Sortino Sign Match,40,40,PASSED
+Missing Rankings,0,0,PASSED
+Ranking Order Correct,True,True,PASSED
+Category Coverage,40,40,PASSED
+CSV Export Records,40,40,PASSED
+CSV Values Matched,True,True,PASSED
+Chart Format,PNG,PNG,PASSED
+Chart DPI Verified,True,True,PASSED

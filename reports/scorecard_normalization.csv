@@ -1,0 +1,6 @@
+﻿component,metric,unique_values,minimum_rank,maximum_rank,minimum_score,maximum_score,average_score,ranking_direction_valid,ties_handled_correctly,validation_status
+cagr,cagr_3yr_pct,40,1.0,40.0,0.0,100.0,50.0,True,True,PASSED
+sharpe,sharpe_ratio,40,1.0,40.0,0.0,100.0,50.0,True,True,PASSED
+alpha,annualised_alpha_pct,40,1.0,40.0,0.0,100.0,50.0,True,True,PASSED
+expense,expense_ratio_pct,31,1.0,39.5,1.282051282051282,100.0,50.0,True,True,PASSED
+drawdown,drawdown_magnitude_pct,40,1.0,40.0,0.0,100.0,50.0,True,True,PASSED

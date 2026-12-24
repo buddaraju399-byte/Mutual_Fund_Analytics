@@ -1,0 +1,10 @@
+﻿task,description,filename,exists,size_kb,rows,columns,unique_schemes,details,status
+1,Daily Returns,returns_computed.csv,True,7371.34,46000.0,11.0,40.0,CSV readable and coverage verified,PASSED
+2,CAGR Analysis,cagr_report.csv,True,7.97,40.0,17.0,40.0,CSV readable and coverage verified,PASSED
+3,Sharpe Ratio,sharpe_values.csv,True,14.15,40.0,23.0,40.0,CSV readable and coverage verified,PASSED
+4,Sortino Ratio,sortino_values.csv,True,14.29,40.0,24.0,40.0,CSV readable and coverage verified,PASSED
+5,Alpha and Beta,alpha_beta.csv,True,21.33,40.0,33.0,40.0,CSV readable and coverage verified,PASSED
+6,Maximum Drawdown,max_drawdown.csv,True,13.69,40.0,31.0,40.0,CSV readable and coverage verified,PASSED
+7,Composite Scorecard,fund_scorecard.csv,True,26.53,40.0,47.0,40.0,CSV readable and coverage verified,PASSED
+8,Benchmark Chart,benchmark_chart.png,True,1274.72,,,,"5870 x 3269, 300 DPI",PASSED
+8,Tracking Error,tracking_error.csv,True,3.76,10.0,22.0,5.0,CSV readable and coverage verified,PASSED

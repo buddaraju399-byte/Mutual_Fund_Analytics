@@ -1,0 +1,34 @@
+﻿Validation_Check,Actual_Value,Expected_Value,Status
+Selected Mutual Funds,5,5,PASSED
+Unique Selected AMFI Codes,5,5,PASSED
+Benchmark Indices,2,2,PASSED
+Required Benchmark Names,True,True,PASSED
+Total Historical Series,7,7,PASSED
+Three Year Starting Date Tolerance,True,True,PASSED
+Valid Analysis End Date,True,True,PASSED
+Missing Historical Values,0,0,PASSED
+Duplicate Trading Dates,0,0,PASSED
+Chronological Date Order,True,True,PASSED
+Positive Historical Values,True,True,PASSED
+Normalized Starting Value,True,True,PASSED
+Missing Normalized Values,0,0,PASSED
+Growth Reconstruction,True,True,PASSED
+Task 2 CAGR Reconciliation,True,True,PASSED
+Cumulative Return Verification,True,True,PASSED
+Daily Return Observation Count,784,784,PASSED
+Tracking Error Calculations,10,10,PASSED
+Complete Fund Benchmark Pairs,True,True,PASSED
+Missing Tracking Errors,0,0,PASSED
+Negative Tracking Errors,0,0,PASSED
+Tracking Error Calculations Passed,10,10,PASSED
+Independent Tracking Error Validation,10,10,PASSED
+Daily Active Return Series,10,10,PASSED
+Missing Active Returns,0,0,PASSED
+Tracking Error CSV Match,True,True,PASSED
+Tracking Identifier Match,True,True,PASSED
+Growth CSV Match,True,True,PASSED
+Growth Date Match,True,True,PASSED
+Growth Column Match,True,True,PASSED
+Total Plotted Growth Series,7,7,PASSED
+Valid PNG Charts,3,3,PASSED
+Main Deliverable Exists,True,True,PASSED

@@ -1,0 +1,5 @@
+﻿amfi_code,scheme_name,fund_house,category,sub_category,expense_ratio_pct,benchmark,cagr_1yr_pct,cagr_3yr_pct,cagr_5yr_pct,analysis_end_date,cagr_1yr_rank,cagr_3yr_rank,category_1yr_rank,category_3yr_rank,cagr_5yr_status,supplied_return_5yr_pct,performance_type
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,Debt,Liquid,0.74,CRISIL Liquid Fund AI Index,7.42505077613469,7.394286300360076,,2026-05-29,30,29,2,1,INSUFFICIENT_NAV_HISTORY,7.94,HIGHEST
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,Equity,Mid Cap,1.38,NIFTY Midcap 50 TRI,22.261065131342207,35.11180209642853,,2026-05-29,15,1,15,1,INSUFFICIENT_NAV_HISTORY,18.94,HIGHEST
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,Debt,Short Duration,0.56,CRISIL Short Term Bond Index,3.704968580461343,3.9163899571040384,,2026-05-29,35,34,6,6,INSUFFICIENT_NAV_HISTORY,6.41,LOWEST
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,Equity,Small Cap,1.38,BSE 250 SmallCap TRI,-42.797614558854406,-11.705806723995272,,2026-05-29,40,40,34,34,INSUFFICIENT_NAV_HISTORY,22.62,LOWEST

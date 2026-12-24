@@ -1,0 +1,9 @@
+﻿task,analysis,deliverable,status
+1,Daily and Annualised Returns,returns_computed.csv,COMPLETED
+2,CAGR Analysis,cagr_report.csv,COMPLETED_WITH_LIMITATION
+3,Sharpe Ratio,sharpe_values.csv,COMPLETED
+4,Sortino Ratio,sortino_values.csv,COMPLETED
+5,Alpha and Beta Regression,alpha_beta.csv,COMPLETED
+6,Maximum Drawdown,max_drawdown.csv,COMPLETED
+7,Composite Fund Scorecard,fund_scorecard.csv,COMPLETED
+8,Benchmark Comparison,benchmark_chart.png; tracking_error.csv,COMPLETED

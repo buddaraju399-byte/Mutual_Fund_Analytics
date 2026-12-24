@@ -1,0 +1,6 @@
+﻿component,metric,description,weight,weight_pct,maximum_points,ranking_direction
+cagr,cagr_3yr_pct,3-Year CAGR,0.3,30.0,30.0,HIGHER_IS_BETTER
+sharpe,sharpe_ratio,Sharpe Ratio,0.25,25.0,25.0,HIGHER_IS_BETTER
+alpha,annualised_alpha_pct,Annualised Alpha,0.2,20.0,20.0,HIGHER_IS_BETTER
+expense,expense_ratio_pct,Expense Ratio,0.15,15.0,15.0,LOWER_IS_BETTER
+drawdown,drawdown_magnitude_pct,Maximum Drawdown Magnitude,0.1,10.0,10.0,LOWER_IS_BETTER

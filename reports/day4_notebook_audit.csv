@@ -1,0 +1,14 @@
+﻿validation_check,actual_value,expected_value,status
+Notebook exists,True,True,PASSED
+Notebook format valid,True,True,PASSED
+At least 59 prior code cells,True,True,PASSED
+Markdown documentation available,True,True,PASSED
+Unexecuted prior cells,0,0,PASSED
+Saved execution errors,0,0,PASSED
+Required deliverables verified,9,9,PASSED
+Matching financial values,440,440,PASSED
+Financial mismatches,0,0,PASSED
+Analytical findings,14,14,PASSED
+Expected drawdown charts,2,2,PASSED
+Verified PNG charts,14,14,PASSED
+Failed PNG charts,0,0,PASSED

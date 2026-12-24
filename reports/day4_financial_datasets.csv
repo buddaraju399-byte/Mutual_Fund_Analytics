@@ -1,0 +1,5 @@
+Dataset,Rows,Columns,Matched_Columns
+clean_benchmark_indices.csv,8050,3,"index_name, close_value"
+clean_fund_master.csv,40,15,"benchmark, expense_ratio_pct"
+clean_nav.csv,46000,3,nav
+clean_performance.csv,40,19,"return_1yr_pct, return_3yr_pct, return_5yr_pct, benchmark_3yr_pct, alpha, beta, sharpe_ratio, sortino_ratio, max_drawdown_pct, expense_ratio_pct"

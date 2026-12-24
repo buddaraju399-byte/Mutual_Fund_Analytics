@@ -1,0 +1,33 @@
+﻿Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Duplicate AMFI Codes,0,0,PASSED
+Successful Dataset Merges,5,5,PASSED
+Scoring Components,5,5,PASSED
+Weight Total,True,True,PASSED
+Maximum Available Points,True,True,PASSED
+Missing Financial Metrics,0,0,PASSED
+Missing Normalized Scores,0,0,PASSED
+Normalization Direction Checks,5,5,PASSED
+Tie Handling Checks,5,5,PASSED
+Missing Composite Scores,0,0,PASSED
+Infinite Composite Scores,0,0,PASSED
+Scores Below Zero,0,0,PASSED
+Scores Above 100,0,0,PASSED
+Average Score Equals 50,True,True,PASSED
+NumPy Validation Passed,40,40,PASSED
+Independent SciPy Score Validation,True,True,PASSED
+Independent Overall Rank Validation,True,True,PASSED
+Contribution Reconciliation,True,True,PASSED
+Missing Overall Rankings,0,0,PASSED
+Correct Ranking Order,True,True,PASSED
+Performance Classification Coverage,40,40,PASSED
+Category Coverage,40,40,PASSED
+Fund House Coverage,40,40,PASSED
+Subcategory Coverage,40,40,PASSED
+CSV Export Records,40,40,PASSED
+CSV Numeric Values Match,True,True,PASSED
+CSV AMFI Codes Match,True,True,PASSED
+CSV Rankings Match,True,True,PASSED
+Top Five Schemes Selected,5,5,PASSED
+Chart Files Valid,True,True,PASSED

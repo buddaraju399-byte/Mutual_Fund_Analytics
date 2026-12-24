@@ -1,0 +1,25 @@
+Validation_Check,Actual_Value,Expected_Value,Status
+Total Schemes,40,40,PASSED
+Unique AMFI Codes,40,40,PASSED
+Total NAV Observations,46000,46000,PASSED
+Missing Daily Drawdowns,0,0,PASSED
+Positive Daily Drawdowns,0,0,PASSED
+Valid Drawdown Range,True,True,PASSED
+Missing Maximum Drawdowns,0,0,PASSED
+Peak Dates Available,40,40,PASSED
+Trough Dates Available,40,40,PASSED
+Valid Peak and Trough Order,True,True,PASSED
+Peak NAV Validation,True,True,PASSED
+Drawdown Formula Check,True,True,PASSED
+NumPy Validation Passed,40,40,PASSED
+NumPy Validation Failed,0,0,PASSED
+Recovery Status Available,40,40,PASSED
+Recovery Date Validation,True,True,PASSED
+Unrecovered Date Validation,True,True,PASSED
+Recovery Classification,40,40,PASSED
+Missing Rankings,0,0,PASSED
+Correct Ranking Direction,True,True,PASSED
+Category Coverage,40,40,PASSED
+CSV Export Records,40,40,PASSED
+CSV Values Matched,True,True,PASSED
+Chart Validation,True,True,PASSED
