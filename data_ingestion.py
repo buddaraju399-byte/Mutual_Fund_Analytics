@@ -2,6 +2,7 @@
 # DAY 1 - DATA INGESTION
 # Bluestock Fintech Mutual Fund Analytics
 
+"""Load and inspect mutual fund source datasets."""
 import pandas as pd
 from pathlib import Path
 
@@ -50,7 +51,6 @@ for filename in datasets:
 
         # Step 7: Display first five rows
         print("\nFirst Five Rows:")
-        print(df.head())
 
         # Step 8: Check missing values
         print("\nMissing Values:")

@@ -6,6 +6,7 @@ from pathlib import Path
 from contextlib import redirect_stdout
 
 def clean(raw, processed, reports):
+    """Clean project datasets and generate quality reports."""
     display = print
     # CELL 2 - LOAD ALL DATASETS
 
@@ -105,7 +106,6 @@ def clean(raw, processed, reports):
     print((nav_numeric.isna() & nav["nav"].notna()).sum())
 
     print("\nFirst 5 Records:")
-    display(nav.head())
 
     print("\nNAV Inspection Completed!")
 
@@ -199,7 +199,6 @@ def clean(raw, processed, reports):
     print(nav_clean.isnull().sum())
 
     print("\nCleaned Data Preview:")
-    display(nav_clean.head())
 
     print("\nNAV Initial Cleaning Completed!")
 
@@ -312,7 +311,6 @@ def clean(raw, processed, reports):
     print("Maximum NAV:", nav_final["nav"].max())
 
     print("\nFirst 5 Records:")
-    display(nav_final.head())
 
     print("\nNAV Advanced Cleaning Check Completed!")
 
@@ -412,7 +410,6 @@ def clean(raw, processed, reports):
         print("Clean NAV file was not written by this cell.")
 
     # Step 5 - Preview cleaned dataset
-    display(nav_final.head())
 
     # CELL 8 - VERIFY CLEANED NAV FILE
 
@@ -491,7 +488,6 @@ def clean(raw, processed, reports):
         display(transactions.describe())
 
         print("\nFirst 5 Records:")
-        display(transactions.head())
 
         print("\nInvestor Transaction Inspection Completed!")
 
@@ -600,7 +596,6 @@ def clean(raw, processed, reports):
 
     # Step 10 - Display preview
     print("\nFirst 5 Records:")
-    display(txn_clean.head())
 
     print("\n" + "=" * 60)
     print("INITIAL TRANSACTION CLEANING COMPLETED!")
@@ -767,7 +762,6 @@ def clean(raw, processed, reports):
     display(txn_validation)
 
     print("\nFirst 5 Records:")
-    display(txn_final.head())
 
     print("\nTransaction Validation Report Saved!")
     print("ADVANCED TRANSACTION CHECK COMPLETED!")
@@ -1038,7 +1032,6 @@ def clean(raw, processed, reports):
     print("=" * 60)
 
     # Step 18 - Display preview
-    display(txn_corrected.head())
 
     # CELL 13 - SCHEME PERFORMANCE INSPECTION
 
@@ -1131,7 +1124,6 @@ def clean(raw, processed, reports):
 
         # Step 11 - Preview records
         print("\nFIRST 5 RECORDS:")
-        display(performance.head())
 
         # Step 12 - Display important results
         print("\n" + "=" * 60)
@@ -1176,7 +1168,6 @@ def clean(raw, processed, reports):
     print(performance.dtypes)
 
     print("\nFIRST 3 RECORDS:")
-    display(performance.head(3))
 
 
     # CELL 14 - SCHEME PERFORMANCE DATA CLEANING
@@ -1343,7 +1334,6 @@ def clean(raw, processed, reports):
 
     # Step 11 - Display cleaned dataset
     print("\nCLEANED DATA PREVIEW:")
-    display(performance_clean.head())
 
     # Step 12 - Final summary
     print("\n" + "=" * 60)
@@ -1617,7 +1607,6 @@ def clean(raw, processed, reports):
 
     # Step 7 - Display cleaned records
     print("\nFIRST 5 RECORDS:")
-    display(saved_performance.head())
 
     # Step 8 - Verify all three processed datasets
     print("\n" + "=" * 60)
@@ -1944,11 +1933,6 @@ def clean(raw, processed, reports):
     # Step 5 - Inspect monthly data
     print("\nFIRST 15 MONTHS:")
 
-    display(
-        sip[
-            ["month", "sip_inflow_crore", "yoy_growth_pct"]
-        ].head(15)
-    )
 
     # Step 6 - Save missing value report
     missing_records.to_csv(
@@ -2321,6 +2305,7 @@ def clean(raw, processed, reports):
         raise ValueError("Remaining datasets require review")
 
 def main():
+    """Load configuration and execute data cleaning."""
     cfg = runpy.run_path(str(Path(__file__).with_name("config.py")))
     folder = Path(tempfile.mkdtemp(prefix="check_", dir=cfg["REPORTS_DIR"]))
     stage = folder / "processed"
@@ -2334,6 +2319,7 @@ def main():
             raise
     for name in cfg["TABLE_MAPPING"]:
         def read(path):
+            """Read a CSV dataset as string values."""
             return pd.read_csv(path / name, dtype=str, keep_default_na=False)
         pd.testing.assert_frame_equal(read(stage), read(cfg["PROCESSED_DIR"]))
         print("MATCH:", name)

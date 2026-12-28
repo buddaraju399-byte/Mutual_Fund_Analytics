@@ -16,6 +16,7 @@ else:
 
 def validate_data():
 
+    """Validate processed dataset quality."""
     print("=" * 65)
     print("AUTOMATED DATA QUALITY VALIDATION")
     print("=" * 65)

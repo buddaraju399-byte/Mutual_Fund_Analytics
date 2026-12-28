@@ -22,11 +22,13 @@ else:
 
 def quote_name(name):
 
+    """Safely quote an SQLite identifier."""
     return '"' + name.replace('"', '""') + '"'
 
 
 def load_database():
 
+    """Load processed datasets into SQLite."""
     print("=" * 65)
     print("AUTOMATED DATABASE LOADING")
     print("=" * 65)

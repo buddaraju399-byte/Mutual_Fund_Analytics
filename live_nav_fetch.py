@@ -1,4 +1,5 @@
 
+"""Fetch live mutual fund NAV data."""
 import requests
 import pandas as pd
 from pathlib import Path
@@ -63,7 +64,6 @@ for code, expected_name in schemes.items():
         print("Actual Fund Name:", actual_name)
         print("Total Records:", len(df))
         print("\nFirst 5 Records:")
-        print(df.head())
         print("\nCSV Saved:", file_path.name)
 
         summary.append({

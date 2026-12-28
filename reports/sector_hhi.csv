@@ -1,0 +1,35 @@
+concentration_rank,amfi_code,scheme_name,portfolio_date,hhi,total_sectors,total_weight_pct,dominant_sector,dominant_sector_weight_pct
+1,119092,Axis Bluechip Fund - Regular - Growth,2025-12-31,0.296828,7,99.990000,IT,48.690000
+2,148569,Mirae Asset Tax Saver Fund - Regular - Growth,2025-12-31,0.255094,7,99.980000,Banking,39.820000
+3,125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,2025-12-31,0.253155,6,100.000000,Banking,41.200000
+4,102887,UTI Flexi Cap Fund - Regular - Growth,2025-12-31,0.251332,6,100.010000,Pharma,39.040000
+5,149323,DSP Midcap Fund - Regular - Growth,2025-12-31,0.241077,7,100.000000,Pharma,41.340000
+6,120505,ICICI Pru Midcap Fund - Regular - Growth,2025-12-31,0.238600,7,100.020000,Pharma,40.750000
+7,118635,Nippon India ETF Nifty 50 BeES,2025-12-31,0.237544,6,99.990000,IT,39.350000
+8,119599,SBI Small Cap Fund - Direct Plan - Growth,2025-12-31,0.232361,7,100.000000,Banking,34.080000
+9,120506,ICICI Pru Value Discovery Fund - Regular - Growth,2025-12-31,0.231372,7,100.020000,Banking,30.400000
+10,100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,2025-12-31,0.227647,7,100.000000,Banking,35.970000
+11,119552,SBI Bluechip Fund - Direct Plan - Growth,2025-12-31,0.227463,7,100.010000,Automobile,32.480000
+12,101207,ABSL Small Cap Fund - Regular - Growth,2025-12-31,0.222771,6,99.990000,Pharma,35.070000
+13,118633,Nippon India Large Cap Fund - Direct - Growth,2025-12-31,0.221200,7,100.000000,Banking,34.180000
+14,120504,ICICI Pru Bluechip Fund - Direct - Growth,2025-12-31,0.221169,8,100.010000,Banking,35.610000
+15,148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,2025-12-31,0.218129,6,99.990000,Banking,33.800000
+16,120841,Kotak Bluechip Fund - Regular - Growth,2025-12-31,0.215850,7,100.010000,Pharma,27.460000
+17,118632,Nippon India Large Cap Fund - Regular - Growth,2025-12-31,0.207176,6,100.020000,Telecom,30.440000
+18,148567,Mirae Asset Large Cap Fund - Regular - Growth,2025-12-31,0.201288,6,99.990000,Banking,30.780000
+19,149324,DSP Small Cap Fund - Regular - Growth,2025-12-31,0.188701,9,100.000000,Pharma,32.520000
+20,119598,SBI Small Cap Fund - Regular Plan - Growth,2025-12-31,0.188122,7,99.990000,IT,31.840000
+21,119093,Axis Bluechip Fund - Direct - Growth,2025-12-31,0.184233,8,100.000000,IT,26.670000
+22,149322,DSP Top 100 Equity Fund - Regular - Growth,2025-12-31,0.182732,7,99.990000,Banking,28.640000
+23,120503,ICICI Pru Bluechip Fund - Regular - Growth,2025-12-31,0.182168,7,100.000000,FMCG,30.670000
+24,102885,UTI Nifty 50 Index Fund - Regular - Growth,2025-12-31,0.180712,8,100.000000,Utilities,28.950000
+25,100016,HDFC Top 100 Fund - Regular Plan - Growth,2025-12-31,0.180588,8,100.000000,IT,25.900000
+26,101206,ABSL Frontline Equity Fund - Regular - Growth,2025-12-31,0.180006,7,100.010000,Banking,25.090000
+27,119094,Axis Midcap Fund - Regular - Growth,2025-12-31,0.175065,6,100.010000,FMCG,23.170000
+28,125497,HDFC Top 100 Fund - Direct Plan - Growth,2025-12-31,0.172411,7,100.000000,IT,26.920000
+29,120842,Kotak Emerging Equity Fund - Regular - Growth,2025-12-31,0.162094,8,99.990000,Automobile,26.660000
+30,118634,Nippon India Small Cap Fund - Regular - Growth,2025-12-31,0.160299,8,100.000000,FMCG,25.230000
+31,119095,Axis Small Cap Fund - Regular - Growth,2025-12-31,0.159614,8,99.990000,IT,24.250000
+32,119551,SBI Bluechip Fund - Regular Plan - Growth,2025-12-31,0.142491,8,100.000000,Utilities,21.330000
+33,120843,Kotak Flexicap Fund - Regular - Growth,2025-12-31,0.136206,9,100.000000,Utilities,19.940000
+34,102886,UTI Mid Cap Fund - Regular - Growth,2025-12-31,0.124070,10,99.980000,Consumer Goods,18.990000

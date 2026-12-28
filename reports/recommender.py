@@ -1,4 +1,5 @@
 
+"""Historical Sharpe-based fund recommendation model for academic analysis."""
 import pandas as pd
 from pathlib import Path
 
@@ -9,6 +10,7 @@ REPORTS = PROJECT_ROOT / "reports"
 
 def load_data():
 
+    """Load datasets required for historical fund ranking."""
     master = pd.read_csv(
         PROCESSED / "clean_fund_master.csv",
         dtype={"amfi_code": str}
@@ -47,6 +49,7 @@ def load_data():
 
 def recommend_funds(risk_appetite):
 
+    """Rank matching funds by historical Sharpe ratio."""
     risk_appetite = risk_appetite.strip().title()
 
     if risk_appetite not in ["Low", "Moderate", "High"]:

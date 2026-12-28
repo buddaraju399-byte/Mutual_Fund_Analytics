@@ -24,6 +24,7 @@ else:
 
 def execute_script(filename):
 
+    """Execute a configured pipeline script."""
     script_path = config.SCRIPTS_DIR / filename
 
     if not script_path.is_file():
@@ -66,6 +67,7 @@ def execute_script(filename):
 
 def run_pipeline():
 
+    """Execute the project pipeline and track its results."""
     start_time = time.perf_counter()
 
     config.create_directories()
